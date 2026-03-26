@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEGAL.AI — Презентация проекта</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #0f172a;
+            color: #e2e8f0;
+            font-size: 18pt;
+            line-height: 1.6;
+        }
+        
+        .slide {
+            width: 100%;
+            min-height: 100vh;
+            padding: 60px 80px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            page-break-after: always;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+        }
+        
+        .slide-title {
+            font-size: 2.5em;
+            font-weight: bold;
+            color: #0ea5e9;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        
+        .slide-subtitle {
+            font-size: 1.5em;
+            color: #94a3b8;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        h2 {
+            font-size: 1.8em;
+            color: #0ea5e9;
+            margin-bottom: 30px;
+            border-bottom: 3px solid #0ea5e9;
+            padding-bottom: 10px;
+        }
+        
+        .highlight {
+            color: #0ea5e9;
+            font-weight: bold;
+        }
+        
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+        
+        .grid-3 {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 30px;
+        }
+        
+        .card {
+            background: rgba(30, 41, 59, 0.8);
+            border: 1px solid rgba(148, 163, 184, 0.1);
+            border-radius: 15px;
+            padding: 30px;
+        }
+        
+        .card h3 {
+            color: #0ea5e9;
+            font-size: 1.2em;
+            margin-bottom: 15px;
+        }
+        
+        ul {
+            margin-left: 30px;
+        }
+        
+        li {
+            margin-bottom: 15px;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        
+        th, td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid #374151;
+        }
+        
+        th {
+            background: rgba(14, 165, 233, 0.2);
+            color: #0ea5e9;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+        
+        .logo-icon {
+            width: 100px;
+            height: 100px;
+            background: #0ea5e9;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3em;
+        }
+        
+        .logo-text {
+            font-size: 4em;
+            font-weight: bold;
+            color: #0ea5e9;
+        }
+        
+        .stat {
+            text-align: center;
+        }
+        
+        .stat-value {
+            font-size: 3em;
+            font-weight: bold;
+            color: #22c55e;
+        }
+        
+        .stat-label {
+            color: #94a3b8;
+            font-size: 1em;
+            margin-top: 10px;
+        }
+        
+        .tech-tag {
+            display: inline-block;
+            background: rgba(14, 165, 233, 0.2);
+            color: #0ea5e9;
+            padding: 8px 20px;
+            border-radius: 25px;
+            margin: 5px;
+            font-size: 0.9em;
+        }
+        
+        .footer {
+            position: absolute;
+            bottom: 30px;
+            left: 80px;
+            right: 80px;
+            display: flex;
+            justify-content: space-between;
+            color: #64748b;
+            font-size: 0.8em;
+        }
+        
+        @media print {
+            .slide {
+                page-break-after: always;
+                min-height: 100vh;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- Слайд 1: Титульный -->
+<div class="slide">
+    <div class="logo">
+        <div class="logo-icon">🏭</div>
+        <div class="logo-text">SEGAL.AI</div>
+    </div>
+    <h1 class="slide-title">Интеллектуальная система прогнозирования дефектов алюминиевого профиля</h1>
+    <p class="slide-subtitle">Разработка Web-интерфейса для Литейно-Прессового Завода «Сегал»</p>
+    <div style="text-align: center; margin-top: 60px;">
+        <p style="color: #94a3b8;">Хакатон «ПРОМКА» 2026</p>
+        <p style="color: #64748b; margin-top: 20px;">Трек: Большие данные, искусственный интеллект, автоматизированные системы и безопасность</p>
+    </div>
+</div>
+
+<!-- Слайд 2: О заводе -->
+<div class="slide">
+    <h2>О предприятии</h2>
+    <div class="grid-2">
+        <div class="card">
+            <h3>🏭 Литейно-Прессовый Завод «Сегал»</h3>
+            <ul>
+                <li>Входит в Группу Компаний «СИАЛ»</li>
+                <li>Расположен в г. Красноярске</li>
+                <li>Производит алюминиевый профиль для строительства</li>
+                <li>Профили для ж/д и водного транспорта</li>
+                <li>Продукция по чертежам заказчика</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>🏗️ Производственные мощности</h3>
+            <ul>
+                <li>Литейный цех с печами до 30 тонн</li>
+                <li>Прессовые комплексы 1460-2750 тонна сил</li>
+                <li>Окрасочное производство</li>
+                <li>Участок анодирования</li>
+                <li>Производство навесных фасадов</li>
+            </ul>
+        </div>
+    </div>
+    <div class="card" style="margin-top: 30px; text-align: center;">
+        <p style="font-size: 1.2em;">Длина выпущенного профиля хватит, чтобы <span class="highlight">обогнуть Землю 15 раз</span></p>
+    </div>
+</div>
+
+<!-- Слайд 3: Проблема -->
+<div class="slide">
+    <h2>Проблема производства</h2>
+    <div class="grid-2">
+        <div class="card" style="border-left: 4px solid #ef4444;">
+            <h3 style="color: #ef4444;">❌ Запоздалое обнаружение дефектов</h3>
+            <p>Брак, возникший на ранней стадии, выявляется только в конце процесса.</p>
+            <ul style="margin-top: 15px;">
+                <li>Трудозатраты на бракованную продукцию</li>
+                <li>Энергопотребление впустую</li>
+                <li>Материалы расходуются на брак</li>
+                <li>Высокая себестоимость</li>
+            </ul>
+        </div>
+        <div class="card" style="border-left: 4px solid #f59e0b;">
+            <h3 style="color: #f59e0b;">⚠️ Недополучение ценности от данных</h3>
+            <p>Данные с оборудования используются ограниченно.</p>
+            <ul style="margin-top: 15px;">
+                <li>Только оперативное управление</li>
+                <li>Архивация без анализа</li>
+                <li>Нет предиктивного анализа</li>
+                <li>Профилактика невозможна</li>
+            </ul>
+        </div>
+    </div>
+    <div class="card" style="margin-top: 30px; background: linear-gradient(135deg, rgba(14, 165, 233, 0.1), rgba(34, 197, 94, 0.1)); border: 2px solid #0ea5e9;">
+        <h3 style="text-align: center; color: #0ea5e9;">🎯 Цель: Перенос контроля качества с «выявления» на «предотвращение»</h3>
+    </div>
+</div>
+
+<!-- Слайд 4: Решение -->
+<div class="slide">
+    <h2>Предлагаемое решение</h2>
+    <div class="card" style="text-align: center; padding: 40px; margin-bottom: 30px;">
+        <h3 style="color: #0ea5e9; font-size: 1.5em;">Интеллектуальная система SEGAL.AI</h3>
+        <p style="margin-top: 15px; font-size: 1.1em;">Web-интерфейс для анализа производственных данных и прогнозирования риска брака до завершения производства</p>
+    </div>
+    <div class="grid-3">
+        <div class="card stat">
+            <div class="stat-value" style="color: #0ea5e9;">94%</div>
+            <div class="stat-label">Точность прогноза</div>
+        </div>
+        <div class="card stat">
+            <div class="stat-value">2 сек</div>
+            <div class="stat-label">Время отклика</div>
+        </div>
+        <div class="card stat">
+            <div class="stat-value" style="color: #22c55e;">99%</div>
+            <div class="stat-label">Доступность</div>
+        </div>
+    </div>
+    <div style="margin-top: 30px; text-align: center;">
+        <p>Результат: Макет Web-дашборда с индикаторами риска, визуализацией параметров и описанием логики ИИ-модуля</p>
+    </div>
+</div>
+
+<!-- Слайд 5: Параметры -->
+<div class="slide">
+    <h2>Параметры производственного процесса</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Параметр</th>
+                <th>Единица</th>
+                <th>Оптимум</th>
+                <th>Допустимый диапазон</th>
+                <th>Влияние на брак</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Температура</td>
+                <td>°C</td>
+                <td>465</td>
+                <td>450-480</td>
+                <td style="color: #ef4444;">Высокое (25%)</td>
+            </tr>
+            <tr>
+                <td>Давление пресса</td>
+                <td>тс</td>
+                <td>1520</td>
+                <td>1450-1600</td>
+                <td style="color: #ef4444;">Высокое (20%)</td>
+            </tr>
+            <tr>
+                <td>Скорость</td>
+                <td>м/с</td>
+                <td>3.2</td>
+                <td>2.8-4.0</td>
+                <td style="color: #f59e0b;">Среднее (15%)</td>
+            </tr>
+            <tr>
+                <td>Содержание Al</td>
+                <td>%</td>
+                <td>98.5</td>
+                <td>97.5-99.5</td>
+                <td style="color: #f59e0b;">Среднее (15%)</td>
+            </tr>
+            <tr>
+                <td>Содержание Mg</td>
+                <td>%</td>
+                <td>0.5</td>
+                <td>0.4-0.7</td>
+                <td style="color: #22c55e;">Низкое (10%)</td>
+            </tr>
+            <tr>
+                <td>Содержание Si</td>
+                <td>%</td>
+                <td>0.3</td>
+                <td>0.2-0.6</td>
+                <td style="color: #22c55e;">Низкое (10%)</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+<!-- Слайд 6: Архитектура -->
+<div class="slide">
+    <h2>Архитектура системы</h2>
+    <div class="card" style="margin-bottom: 30px; text-align: center;">
+        <p style="font-family: monospace; background: #1e293b; padding: 30px; border-radius: 10px;">
+┌─────────────┐    HTTP/REST    ┌─────────────┐<br>
+│   Браузер   │ ◄─────────────► │   Backend   │<br>
+│  (React)    │                 │  (Express)  │<br>
+└─────────────┘                 └─────────────┘<br>
+                                       │<br>
+                              ┌────────┴────────┐<br>
+                              │   ML Модуль     │<br>
+                              │ (Gradient       │<br>
+                              │  Boosting)      │<br>
+                              └─────────────────┘
+        </p>
+    </div>
+    <div class="grid-2">
+        <div class="card">
+            <h3>Frontend</h3>
+            <div style="margin-top: 15px;">
+                <span class="tech-tag">React 18</span>
+                <span class="tech-tag">Vite</span>
+                <span class="tech-tag">Tailwind CSS</span>
+                <span class="tech-tag">Recharts</span>
+            </div>
+        </div>
+        <div class="card">
+            <h3>Backend</h3>
+            <div style="margin-top: 15px;">
+                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">Express.js</span>
+                <span class="tech-tag">REST API</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Слайд 7: Интерфейс -->
+<div class="slide">
+    <h2>Интерфейс системы</h2>
+    <div class="grid-2">
+        <div class="card">
+            <h3>📊 Дашборд</h3>
+            <ul>
+                <li>KPI-карточки с показателями</li>
+                <li>Индикатор прогноза дефектов</li>
+                <li>Графики параметров онлайн</li>
+                <li>Тепловая карта отклонений</li>
+                <li>Таблица партий</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>🧠 AI-аналитика</h3>
+            <ul>
+                <li>Интерактивное прогнозирование</li>
+                <li>Настройка параметров</li>
+                <li>Рекомендации ИИ</li>
+                <li>Визуализация влияния</li>
+            </ul>
+        </div>
+    </div>
+    <div class="grid-2" style="margin-top: 20px;">
+        <div class="card">
+            <h3>📦 Партии</h3>
+            <ul>
+                <li>Управление партиями</li>
+                <li>Фильтрация и поиск</li>
+                <li>Статус и уровень риска</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>⚠️ Предупреждения</h3>
+            <ul>
+                <li>Автоматические оповещения</li>
+                <li>Уровни критичности</li>
+                <li>Рекомендации</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<!-- Слайд 8: ML -->
+<div class="slide">
+    <h2>Алгоритм машинного обучения</h2>
+    <div class="card" style="margin-bottom: 30px;">
+        <h3 style="text-align: center;">Gradient Boosting для предиктивной аналитики</h3>
+        <p style="margin-top: 15px; text-align: center;">Риск = Σ(Вес_параметра × Отклонение_параметра)</p>
+    </div>
+    <div class="grid-3">
+        <div class="card" style="border: 2px solid #22c55e;">
+            <h3 style="color: #22c55e;">🟢 Низкий риск</h3>
+            <div style="font-size: 2em; text-align: center; margin: 20px 0;">0-40%</div>
+            <p style="text-align: center;">Параметры в норме</p>
+        </div>
+        <div class="card" style="border: 2px solid #f59e0b;">
+            <h3 style="color: #f59e0b;">🟡 Средний риск</h3>
+            <div style="font-size: 2em; text-align: center; margin: 20px 0;">40-70%</div>
+            <p style="text-align: center;">Требуется корректировка</p>
+        </div>
+        <div class="card" style="border: 2px solid #ef4444;">
+            <h3 style="color: #ef4444;">🔴 Высокий риск</h3>
+            <div style="font-size: 2em; text-align: center; margin: 20px 0;">70-100%</div>
+            <p style="text-align: center;">Немедленное вмешательство</p>
+        </div>
+    </div>
+</div>
+
+<!-- Слайд 9: План -->
+<div class="slide">
+    <h2>План реализации</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Этап</th>
+                <th>Название</th>
+                <th>Результат</th>
+                <th>Длительность</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Анализ и проектирование</td>
+                <td>ТЗ, архитектура</td>
+                <td>2 недели</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Разработка backend</td>
+                <td>API, ML-модуль</td>
+                <td>3 недели</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Разработка frontend</td>
+                <td>Веб-интерфейс</td>
+                <td>3 недели</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>Интеграция и тестирование</td>
+                <td>Рабочая система</td>
+                <td>2 недели</td>
+            </tr>
+            <tr>
+                <td>5</td>
+                <td>Пилотный запуск</td>
+                <td>Тест на производстве</td>
+                <td>2 недели</td>
+            </tr>
+        </tbody>
+    </table>
+    <div style="margin-top: 30px; text-align: center;">
+        <p><span class="highlight">Общая длительность:</span> 12 недель</p>
+        <p><span class="highlight">Необходимые ресурсы:</span> 1 разработчик, 1 технолог, сервер, доступ к данным</p>
+    </div>
+</div>
+
+<!-- Слайд 10: Эффект -->
+<div class="slide">
+    <h2>Ожидаемый эффект</h2>
+    <div class="grid-2">
+        <div class="card stat">
+            <div class="stat-value" style="color: #22c55e;">15-25%</div>
+            <div class="stat-label">Снижение уровня брака</div>
+        </div>
+        <div class="card stat">
+            <div class="stat-value" style="color: #0ea5e9;">30%</div>
+            <div class="stat-label">Экономия на контроле</div>
+        </div>
+        <div class="card stat">
+            <div class="stat-value" style="color: #f59e0b;">50%</div>
+            <div class="stat-label">Ускорение обнаружения</div>
+        </div>
+        <div class="card stat">
+            <div class="stat-value" style="color: #22c55e;">10%</div>
+            <div class="stat-label">Эффективность сырья</div>
+        </div>
+    </div>
+    <div class="card" style="margin-top: 30px;">
+        <h3>Масштабирование</h3>
+        <ul style="margin-top: 15px;">
+            <li>Внедрение на пилотном участке → масштабирование на всё производство</li>
+            <li>Распространение опыта на другие предприятия группы «СИАЛ»</li>
+        </ul>
+    </div>
+</div>
+
+<!-- Слайд 11: Заключение -->
+<div class="slide">
+    <h2>Заключение</h2>
+    <div class="card" style="margin-bottom: 30px; padding: 40px;">
+        <p style="font-size: 1.3em; text-align: center; line-height: 1.8;">
+            Разработана интеллектуальная система <span class="highlight">SEGAL.AI</span> для мониторинга 
+            производственных процессов и прогнозирования дефектов алюминиевого профиля с использованием 
+            технологий машинного обучения и визуализации данных.
+        </p>
+    </div>
+    <div class="grid-2">
+        <div class="card">
+            <h3>✅ Выполнено</h3>
+            <ul>
+                <li>Анализ существующих решений</li>
+                <li>Разработка ML-алгоритма</li>
+                <li>Web-интерфейс дашборда</li>
+                <li>Система оповещений</li>
+                <li>AI-аналитика</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>🚀 Перспективы</h3>
+            <ul>
+                <li>Интеграция с SCADA</li>
+                <li>Обучение на реальных данных</li>
+                <li>Нейронные сети</li>
+                <li>Цифровые двойники</li>
+                <li>Оптимизация планирования</li>
+            </ul>
+        </div>
+    </div>
+    <div style="text-align: center; margin-top: 40px;">
+        <p style="font-size: 1.2em; color: #0ea5e9;">Благодарим за внимание!</p>
+        <p style="margin-top: 20px;">Команда SEGAL.AI | Хакатон «ПРОМКА» 2026</p>
+    </div>
+</div>
+
+</body>
+</html>

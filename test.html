@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test</title>
+</head>
+<body style="background:#0f172a;color:white;padding:40px;font-family:Arial;">
+    <h1>SEGAL.AI Test</h1>
+    <div id="status">Loading...</div>
+    <script>
+        document.getElementById('status').innerHTML = 'JavaScript works!';
+        
+        fetch('http://localhost:5000/api/health')
+            .then(r => r.json())
+            .then(d => {
+                document.getElementById('status').innerHTML = 'Backend: ' + d.message;
+            })
+            .catch(e => {
+                document.getElementById('status').innerHTML = 'Error: ' + e.message;
+            });
+    </script>
+</body>
+</html>
